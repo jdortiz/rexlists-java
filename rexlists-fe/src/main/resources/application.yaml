@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: Rexlists Back End
+gg:
+  jte:
+    development-mode: true
